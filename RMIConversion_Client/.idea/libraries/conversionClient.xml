@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="conversionClient">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../RMIConversion_Server/out/artifacts/RMIConversion_Server_jar/conversionClient.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
